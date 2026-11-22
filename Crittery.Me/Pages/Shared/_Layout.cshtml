@@ -27,12 +27,14 @@
         <meta property="twitter:card" content="summary_large_image">
         <link rel="canonical" href="https://crittery.me">
     }
-    <link rel="preload" as="style" href="@Url.Content("~/lib/bootstrap/css/bootstrap-reboot.min.css")" />
-    <link rel="preload" as="style" href="@Url.Content("~/css/site.css")" />
+    <link rel="preload" as="style" href="~/lib/bootstrap/css/bootstrap-reboot.min.css" />
+    <link rel="preload" as="style" href="~/css/site.css" />
     <script type="importmap"></script>
-    <link rel="icon" type="image/png" href="img/favicon.png">
-    <link rel="stylesheet" href="@Url.Content("~/lib/bootstrap/css/bootstrap-reboot.min.css")" />
-    <link rel="stylesheet" href="@Url.Content("~/css/site.css")" asp-append-version="true" />    
+    <link rel="icon" type="image/x-icon" href="~/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="~/apple-touch-icon.png">
+    <link rel="manifest" href="~/site.webmanifest" />
+    <link rel="stylesheet" href="~/lib/bootstrap/css/bootstrap-reboot.min.css"/>
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />    
     @await RenderSectionAsync("Head", required: false)
 </head>
 <body>
@@ -50,7 +52,7 @@
             @RenderBody()
         </main>
     </div>
-    <script src="@Url.Content("~/js/site.js")" asp-append-version="true"></script>
+    <script src="~/js/site.js" asp-append-version="true"></script>
     @await RenderSectionAsync("Scripts", required: false)
 </body>
 </html>
