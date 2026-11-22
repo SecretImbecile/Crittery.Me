@@ -1,4 +1,5 @@
-﻿@using Crittery.Me.Data.Models
+﻿@* Fullscreen photo viewer *@
+@using Crittery.Me.Data.Models
 @model PhotosModel
 @{
     Photo photo = Model.PhotoCurrent ?? throw new NullReferenceException("Selected photo could not be referenced");

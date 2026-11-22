@@ -36,21 +36,8 @@
     @await RenderSectionAsync("Head", required: false)
 </head>
 <body>
-    <picture id="artwork" role="button" tabindex="0" onclick="inspectOpen();">
-        <source srcset="/img/art/character-awd.webp" type="image/webp">
-        <source srcset="/img/art/character-awd.png" type="image/png">
-        <img src="/img/art/character-awd.png" width="773" height="1920" alt="A black and white sketch of Linden by AWD!">
-    </picture>
-    <figure id="artwork-full">
-        <picture tabindex="0" onclick="inspectClose();">
-            <source srcset="/img/art/character-awd-full.webp" type="image/webp">
-            <source srcset="/img/art/character-awd-full.jpg" type="image/jpg">
-            <img src="/img/art/character-awd-full.jpg" width="1484" height="1920" loading="lazy" alt="A black and white sketch of Linden by AWD!">
-        </picture>
-        <figcaption><a href="https://vgen.co/awd/service/character-sketch/91797a16-670d-458b-9bd1-40f189bd9310" target="_blank">Character Sketch</a> commission of Linden by <a href="https://awd.carrd.co/" target="_blank">AWD!</a></figcaption>
-    </figure>
+    <partial name="Partials/_ArtViewer" />    
     @await RenderSectionAsync("Figures", required: false)
-
     <div id="container">
         <main>
             <header>
