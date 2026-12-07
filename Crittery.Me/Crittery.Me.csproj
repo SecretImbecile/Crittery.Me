@@ -14,7 +14,7 @@
 		<AssemblyName>Crittery.Me</AssemblyName>
 		<AssemblyTitle>Crittery Me Website</AssemblyTitle>
 		<Copyright>Jack Kelly</Copyright>
-		<VersionPrefix>1.0.0</VersionPrefix>
+		<VersionPrefix>1.0.1</VersionPrefix>
 		<!--Package metadata-->
 		<Description>Search the text of the web novel Soft Touch.</Description>
 		<PackageIcon>wwwroot\favicon-192x192.png</PackageIcon>
